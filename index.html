@@ -2957,5 +2957,23 @@ function sendAmbassadorForm(){
     #psDebrief { width:min(60vw, 900px) !important; }
   }
 </style>
+
+<style>
+  /* FINAL MOBILE FLOW TUNING: reduce swipe count through Features on phones */
+  @media ((max-width:600px) and (orientation:portrait)) {
+    .plan-scroll { height: 680vh !important; }
+    .ps-dots { bottom: 2.2% !important; }
+    .ps-brief-reveal, .pw-reveal, .ps-phy-reveal, .db-reveal, .chat-reveal, .sh-reveal {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+  }
+
+  @media ((max-width:390px) and (orientation:portrait)) {
+    .plan-scroll { height: 720vh !important; }
+  }
+</style>
+
 </body>
 </html>
